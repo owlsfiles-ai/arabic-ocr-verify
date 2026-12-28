@@ -1,5 +1,14 @@
 # مخرج OCR عربي إلى Word مع طبقة تحقّق
 
+<!-- downloads:start -->
+## ⬇️ التحميل | Download
+
+- [arabic-ocr-verify-v0.1.0.zip](https://github.com/owlsfiles-ai/arabic-ocr-verify/releases/download/v0.1.0/arabic-ocr-verify-v0.1.0.zip)
+- [SHA256SUMS.txt](https://github.com/owlsfiles-ai/arabic-ocr-verify/releases/download/v0.1.0/SHA256SUMS.txt)
+- [صفحة الإصدارات | All releases](https://github.com/owlsfiles-ai/arabic-ocr-verify/releases)
+<!-- downloads:end -->
+
+
 أنبوب يحوّل صفحات كتاب عربي ممسوح إلى نص عربي، ثم إلى ملف Word بترتيب RTL حقيقي،
 ومعه طبقة تحقّق تعلّم ما هو مشكوك فيه بدل أن تعرضه كأنه مقروء بيقين.
 
